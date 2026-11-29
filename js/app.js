@@ -56,7 +56,7 @@ const SECTIONS = [
       "The Journal of Finance 78, no. 3 (2023): 1449–1498. https://doi.org/10.1111/jofi.13219",
     dataCitation:
       'Sautner, Zacharias, Laurence van Lent, Grigory Vilkov, and Ruishen Zhang. "Data for ‘Firm-Level Climate Change Exposure’." ' +
-      "https://cepheusl.github.io/social_exposure_web/climate/data.html",
+      "https://sustainexposure.com/climate/data.html",
     bibtex:
 `@article{sautner2023firm,
   title   = {Firm-Level Climate Change Exposure},
