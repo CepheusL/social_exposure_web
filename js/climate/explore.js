@@ -4,8 +4,8 @@
   const meta = await App.getMeta();
   await App.lookups();
 
-  const LAST_YEAR = meta.year_max;
-  const MIX_PERIODS = [[2001, 2005], [2006, 2010], [2011, 2015], [2016, 2019], [2020, 2022], [2023, 2024]];
+  const LAST_YEAR = +meta.quarter_max.slice(0, 4);
+  const MIX_PERIODS = [[2001, 2005], [2006, 2010], [2011, 2015], [2016, 2019], [2020, 2022], [2023, 2025]];
   const SUB = ["op", "rg", "ph"];
   const OTHER = { key: "other", label: "Other climate change talk", color: "#c9c7bf" };
   const REF_COLOR = "#8a877f";

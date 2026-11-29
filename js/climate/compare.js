@@ -20,7 +20,7 @@
            ["Big Tech", ["US0378331005", "US5949181045", "US02079K3059", "US0231351067"]]],
   };
 
-  const LAST_YEAR = meta.year_max;
+  const LAST_YEAR = +meta.quarter_max.slice(0, 4);
   let type = ["country", "industry", "firm"].includes(App.param("entity_type")) ? App.param("entity_type") : "country";
   const state = {
     topic: TOPICS[App.param("topic")] ? App.param("topic") : "cc",

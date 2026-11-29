@@ -1,19 +1,19 @@
 Firm-Level Climate Change Exposure
 ==================================
 
-Data repository: https://cepheusl.github.io/social_exposure_web/climate/data.html
+Data repository: https://sustainexposure.com/climate/data.html
 Files:
-  (i)  firmquarter_score_2024Q4_Version_2025_Jul_03.csv
-  (ii) firmyear_score_2024Q4_Version_2025_Jul_03.csv
-Version: 2025 Jul 03
-Time coverage: 2001Q1 to 2024Q4
+  (i)  firmquarter_score_2026Q2_202611.csv
+  (ii) firmyear_score_2026Q2_202611.csv
+Version: 2026 Nov
+Time coverage: 2001Q1 to 2026Q2
 
 Please read this document in full before using the data. These details matter for using it correctly.
 
 
 1. Overview
 -----------
-This dataset provides quarterly and annual firm-level measures of climate change exposure, risk and sentiment for a global sample of firms from 2001Q1 to 2024Q4. The measures come from the conversation on firms' earnings conference calls. They cover climate change as a whole and three climate change topics: opportunities, regulatory shocks and physical shocks.
+This dataset provides quarterly and annual firm-level measures of climate change exposure, risk and sentiment for a global sample of firms from 2001Q1 to 2026Q2. The measures come from the conversation on firms' earnings conference calls. They cover climate change as a whole and three climate change topics: opportunities, regulatory shocks and physical shocks.
 
 
 2. Unit of observation and structure
@@ -63,7 +63,7 @@ Following Hassan et al. (2019), the sentiment and risk measures can be read as c
 
 All scores are shares of the transcript's bigrams. The paper multiplies them by 1,000 in its tables, and so does the website. A value of 0.001 in the files equals one climate change bigram per 1,000 bigrams.
 
-Annual scores are averages over the firm's earnings calls in the year. For an extensive description of the data and the method, please read the data and methodology sections of the paper cited in Section 4.
+Annual scores are averages over the firm's earnings calls in the year. Year 2026 covers 2026Q1 and 2026Q2 only. For an extensive description of the data and the method, please read the data and methodology sections of the paper cited in Section 4.
 
 
 4. Citation
@@ -74,6 +74,6 @@ Please cite the following study when using this Climate Change Exposure, Risk an
 
 The data are publicly available and free to use, provided that the data source is acknowledged as follows:
 
-  Z. Sautner, L. van Lent, G. Vilkov, and R. Zhang. "Data for 'Firm-Level Climate Change Exposure'". https://cepheusl.github.io/social_exposure_web/climate/data.html
+  Z. Sautner, L. van Lent, G. Vilkov, and R. Zhang. "Data for 'Firm-Level Climate Change Exposure'". https://sustainexposure.com/climate/data.html
 
 Please cite both the dataset and the associated paper in any work that uses these resources.
